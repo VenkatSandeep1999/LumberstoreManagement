@@ -1,0 +1,1 @@
+Designed and implemented a menu-driven Inventory Management System in C++ for a small convenience store. The application manages up to 100 items and supports adding new items, displaying inventory details, and searching items by ID or name using object-oriented programming principles.
